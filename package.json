@@ -1,0 +1,12 @@
+{
+  "name": "prova_expressjs",
+  "version": "1.0.0",
+  "description": "prima app BE completa ",
+  "license": "ISC",
+  "author": "Valeria Gabrielli",
+  "type": "commonjs",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
